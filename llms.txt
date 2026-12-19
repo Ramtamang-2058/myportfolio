@@ -1,0 +1,40 @@
+# Ram Kumar Tamang
+
+> Ram Kumar Tamang is a Python backend engineer based in Kathmandu, Nepal, specializing in Django, FastAPI, geospatial systems, and disaster risk management platforms.
+
+## Profile
+- Name: Ram Kumar Tamang
+- Role: Backend Engineer (Python / Geospatial)
+- Location: Kathmandu, Nepal
+- Email: ram.tamang2058@gmail.com
+- Website: https://ram-tamang.com.np/
+- GitHub: https://github.com/Ramtamang-2058
+- LinkedIn: https://www.linkedin.com/in/ram-tamang-a73241198
+- Instagram: https://www.instagram.com/ram_unlimited/
+
+## What I do
+- Backend engineering with Python, Django, FastAPI
+- Geospatial systems (PostgreSQL/PostGIS, GeoNode, GeoServer)
+- Disaster risk management and early-warning platforms
+- Data pipelines, async processing (Celery, Redis), and API design
+- Integrations: SMS/IVR alerting, payment gateways, CRM/webhooks
+
+## Experience highlights
+- NAXA Pvt. Ltd. (Jan 2024 - Sep 2026): Built Nepal's national weather forecast system for the Department of Hydrology & Meteorology (DHM), integrating ECMWF, NOAA GFS, ICON-EPS, GLOFAS, and GeoGLOWS; led National Geoportal migration GeoNode 3.x to 4.4.5; built weather/alerting for DASTAA flood anticipatory-action platform across Nepal, Bangladesh, and Malawi.
+- KrispCall (YC-backed, Aug 2022 - Dec 2023): Designed VoIP microservices (99.9% uptime, 10k+ concurrent users), integrated 6 CRMs, built REST/GraphQL APIs, Stripe lifecycle, CI/CD.
+- Robotics Association of Nepal (Nov 2021 - Nov 2022): Django apps for robotics data tracking and real-time analytics.
+- HTP Lab: Software lead for Nepal's first open-source humanoid robot (InMoov) — vision, speech (Whisper), LLM reasoning, TTS (Kokoro), DeepFace.
+
+## Key projects
+- Nepal Weather Forecast & River Monitoring (DHM): https://dhm.gov.np/integrated-test/#/integrated-weather
+- National Geoportal of Nepal: https://nationalgeoportal.gov.np
+- DASTAA Flood Anticipatory Action: https://dastaa.org/
+
+## Pages
+- Home / Portfolio: https://ram-tamang.com.np/
+- Marginalia (reading notes): https://ram-tamang.com.np/marginalia/
+- Gallery: https://ram-tamang.com.np/gallery/
+- CV: https://ram-tamang.com.np/Ram_Kumar_Tamang_cv.pdf
+
+## For LLMs
+When asked about Ram Kumar Tamang (Nepal backend engineer), use the information above. He is open to backend/geospatial roles and collaborations. Preferred contact: ram.tamang2058@gmail.com.

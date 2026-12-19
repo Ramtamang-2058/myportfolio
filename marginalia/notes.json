@@ -1,0 +1,142 @@
+[
+  {
+    "id": "n1",
+    "public": true,
+    "category": "meaning",
+    "book": "Man's Search for Meaning",
+    "author": "Viktor E. Frankl",
+    "quote": "Everything can be taken from a man but one thing: the last of the human freedoms — to choose one's attitude in any given set of circumstances.",
+    "note": "A concentration-camp survivor writing about freedom of attitude rearranged how I think about hard weeks. There is always one variable left under my control.",
+    "created": "2026-01-01"
+  },
+  {
+    "id": "n2",
+    "public": true,
+    "category": "stoic",
+    "book": "Meditations",
+    "author": "Marcus Aurelius",
+    "quote": "The impediment to action advances action. What stands in the way becomes the way.",
+    "note": "Every production incident is this sentence with a timestamp. The blocker isn't blocking the work — it is the work.",
+    "created": "2026-01-02"
+  },
+  {
+    "id": "n3",
+    "public": true,
+    "category": "stoic",
+    "book": "Antifragile",
+    "author": "Nassim Nicholas Taleb",
+    "quote": "Wind extinguishes a candle and energizes fire.",
+    "note": "Same chaos, two outcomes — the difference is what you're made of. I want to be the thing that gets stronger when the plan breaks.",
+    "created": "2026-01-03"
+  },
+  {
+    "id": "n4",
+    "public": true,
+    "category": "work",
+    "book": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "quote": "Wealth is what you don't see.",
+    "note": "The loudest purchases are usually the quietest bank accounts. Saved me from confusing income with wealth — in money and in attention.",
+    "created": "2026-01-04"
+  },
+  {
+    "id": "n5",
+    "public": true,
+    "category": "work",
+    "book": "Zero to One",
+    "author": "Peter Thiel",
+    "quote": "Every moment in business happens only once.",
+    "note": "The next Bill Gates won't build an operating system, and the next NAXA won't build another geoportal. Copying removes the value; the moment is the moat.",
+    "created": "2026-01-05"
+  },
+  {
+    "id": "n6",
+    "public": true,
+    "category": "fiction",
+    "book": "Notes from Underground",
+    "author": "Fyodor Dostoevsky",
+    "quote": "I am a sick man… I am a spiteful man. I am an unattractive man. I believe my liver is diseased.",
+    "note": "The most honest opening line in literature. Everyone has an underground man — mine talks mostly at 2 a.m., right after I say I'll sleep early.",
+    "created": "2026-01-06"
+  },
+  {
+    "id": "n7",
+    "public": true,
+    "category": "fiction",
+    "book": "The Picture of Dorian Gray",
+    "author": "Oscar Wilde",
+    "quote": "The only way to get rid of a temptation is to yield to it.",
+    "note": "Beautiful, logical, and completely wrong — which is exactly why it's terrifying. Wilde writes warnings that sound like invitations.",
+    "created": "2026-01-07"
+  },
+  {
+    "id": "n8",
+    "public": true,
+    "category": "stoic",
+    "book": "Beyond Good and Evil",
+    "author": "Friedrich Nietzsche",
+    "quote": "He who fights with monsters should see to it that he himself does not become a monster.",
+    "note": "Written for anyone who has fought bad process with harsher process, or answered a rude code review with a ruder one. The abyss also reads pull requests.",
+    "created": "2026-01-08"
+  },
+  {
+    "id": "n9",
+    "public": true,
+    "category": "meaning",
+    "book": "Socrates Express",
+    "author": "Eric Weiner",
+    "quote": "The unexamined life may not be worth living, but the over-examined life is no picnic either.",
+    "note": "Philosophy as a practical toolkit, not a museum. Bonus memory: I met Eric Weiner at Boudha — told him this book rode every bus in Kathmandu with me.",
+    "created": "2026-01-09"
+  },
+  {
+    "id": "n10",
+    "public": true,
+    "category": "work",
+    "book": "The 80/20 Principle",
+    "author": "Richard Koch",
+    "quote": "A minority of causes, inputs, or effort usually lead to a majority of the results, outputs, or rewards.",
+    "note": "Twenty percent of the code causes eighty percent of the incidents — I've lived this table of contents. Profile before you optimise, in systems and in weeks.",
+    "created": "2026-01-10"
+  },
+  {
+    "id": "n11",
+    "public": true,
+    "category": "work",
+    "book": "Million Dollar Weekend",
+    "author": "Noah Kagan",
+    "quote": "Validation is finding three customers in forty-eight hours who will give you money for your idea.",
+    "note": "The antidote to building in secret for six months. Ask first, build second — the same reason I ship an ugly working demo before writing a single design doc.",
+    "created": "2026-01-11"
+  },
+  {
+    "id": "n12",
+    "public": true,
+    "category": "work",
+    "book": "Screw Business as Usual",
+    "author": "Richard Branson",
+    "quote": "Screw it, let's do it.",
+    "note": "Two words that beat a hundred planning meetings. I watched this exact energy turn hackathon wins into an actual company — my juniors didn't wait for permission, and neither should anyone.",
+    "created": "2026-01-12"
+  },
+  {
+    "id": "n13",
+    "public": true,
+    "category": "meaning",
+    "book": "The Geography of Bliss",
+    "author": "Eric Weiner",
+    "quote": "Happiness is not a noun or verb. It's a conjunction. Connective tissue.",
+    "note": "A grump travelling the world to find happy places, and the finding is always the same: people. Explains why my best work days involve a full room, and why I met this very author at Boudha and talked his ear off.",
+    "created": "2026-01-13"
+  },
+  {
+    "id": "n14",
+    "public": true,
+    "category": "work",
+    "book": "21 Lessons for the 21st Century",
+    "author": "Yuval Noah Harari",
+    "quote": "In a world deluged by irrelevant information, clarity is power.",
+    "note": "Could be the tagline for every data pipeline I've built. Most systems don't fail from missing data — they drown in the irrelevant kind.",
+    "created": "2026-01-14"
+  }
+]
